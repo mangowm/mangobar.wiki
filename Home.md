@@ -2,30 +2,38 @@
 
 **mangobar** is a Wayland status bar for
 [mangowm](https://github.com/mangowm/mangowm), built on `wlr-layer-shell`.
+It reads all of its runtime settings from JSONC and CSS; there are no
+hard-coded module defaults beyond the sample files below.
 
-## Getting started
+## Configuration files
 
-- [Installation](./Installation)
-- [Configuration](./Configuration)
-- [Styling](./Styling)
+mangobar reads its configuration from these locations, in order of
+precedence:
 
-## Modules
+| File | Env var override | Default location |
+| --- | --- | --- |
+| Bar / module configuration | `$MANGOBAR_CONFIG` | `~/.config/mangobar/config.jsonc` |
+| Styling (CSS) | `$MANGOBAR_CSS` | `~/.config/mangobar/style.css` |
 
-Every module has its own page with a config example, an options table and
-CSS styling:
+> **Tip:** the repository ships working examples to copy as a starting
+> point: [`config.jsonc`](https://github.com/mangowm/mangobar/blob/main/config.jsonc)
+> and [`style.css.example`](https://github.com/mangowm/mangobar/blob/main/style.css.example).
 
-- [Tags (workspaces)](./Module:-Tags)
-- [Window](./Module:-Window)
-- [Layout](./Module:-Layout)
-- [Custom](./Module:-Custom)
-- [Battery](./Module:-Battery)
-- [CPU](./Module:-CPU)
-- [Memory](./Module:-Memory)
-- [PulseAudio](./Module:-PulseAudio)
-- [Brightness](./Module:-Brightness)
-- [Network](./Module:-Network)
-- [Clock](./Module:-Clock)
-- [Hideclients](./Module:-Hideclients)
-- [Keymode](./Module:-Keymode)
-- [Keyboard Layout](./Module:-Keyboard-Layout)
-- [Tray](./Module:-Tray)
+```sh
+mkdir -p ~/.config/mangobar
+cp config.jsonc ~/.config/mangobar/config.jsonc
+cp style.css.example ~/.config/mangobar/style.css
+```
+
+## Running
+
+Run `mangobar` inside a mangowm session:
+
+```sh
+mangobar
+```
+
+The bar appears automatically and picks up the config and style files above.
+See [Installation](./Installation) for build and package-manager options,
+[Configuration](./Configuration) for every bar/module option, and
+[Styling](./Styling) for the CSS side.
