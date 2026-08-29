@@ -18,7 +18,7 @@ Shows the title of the active window. Place `window` in a `modules-*` list.
 | Option | Type | Default | Description |
 | --- | --- | --- | --- |
 | `format` | string | `{}` | Format; `{}` is replaced with the window title |
-| `max-length` | int (px) | `0` | Maximum rendered text width in pixels (see [[configuration|Configuration]]) |
+| `max-length` | int (px) | `0` | Maximum rendered text width in pixels (see [Configuration](./Configuration)) |
 
 ## Styling
 
