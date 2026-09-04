@@ -4,6 +4,12 @@ The configuration is a JSONC file (JSON with `//` comments and trailing
 commas allowed). mangobar reads it from `$MANGOBAR_CONFIG` or
 `~/.config/mangobar/config.jsonc`.
 
+For multi-monitor setups the top level may also be an **array of
+profiles**, each bound to one or more outputs by name, so every monitor can
+have its own modules, height and formats. See
+[Multi-Monitor Configuration](./Multi-Monitor-Configuration) for the
+profile syntax and examples.
+
 ## Bar Options
 
 | Option | Type | Default | Description |

@@ -36,4 +36,6 @@ mangobar
 The bar appears automatically and picks up the config and style files above.
 See [Installation](./Installation) for build and package-manager options,
 [Configuration](./Configuration) for every bar/module option, and
-[Styling](./Styling) for the CSS side.
+[Styling](./Styling) for the CSS side. Running multiple monitors with a
+different bar on each one is covered in
+[Multi-Monitor Configuration](./Multi-Monitor-Configuration).

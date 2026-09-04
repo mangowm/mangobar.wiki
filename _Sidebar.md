@@ -1,6 +1,7 @@
 - [Home](./Home)
 - [Installation](./Installation)
 - [Configuration](./Configuration)
+- [Multi-Monitor Configuration](./Multi-Monitor-Configuration)
 - [Styling](./Styling)
 - Modules:
     - [Tags (workspaces)](./Module:-Tags)
