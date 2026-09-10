@@ -95,10 +95,25 @@ services.mangobar.settings = {
 
 ## Running
 
-Run `mangobar` inside a mangowm session. It reads configuration from:
+Run `mangobar` inside a mangowm session:
 
-1. `$MANGOBAR_CONFIG`
-2. `~/.config/mangobar/config.jsonc`
+```sh
+mangobar
+```
 
-The CSS style file is read from `$MANGOBAR_CSS` first, then
-`~/.config/mangobar/style.css`.
+### Command-line options
+
+| Flag | Description |
+| --- | --- |
+| `-h` | Show the usage message and exit |
+| `-v` | Show the version and exit |
+| `-c <path>` | Use the given configuration file (JSONC) |
+| `-s <path>` | Use the given CSS style file |
+
+`-c` and `-s` are checked first. When they are omitted, the config is read
+from `$MANGOBAR_CONFIG`, then `~/.config/mangobar/config.jsonc`, and the CSS
+style file from `$MANGOBAR_CSS`, then `~/.config/mangobar/style.css`.
+
+```sh
+mangobar -c ~/alt/config.jsonc -s ~/alt/style.css
+```

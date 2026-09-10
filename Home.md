@@ -33,6 +33,14 @@ Run `mangobar` inside a mangowm session:
 mangobar
 ```
 
+Useful flags: `-h` prints the usage, `-v` prints the version, and
+`-c <path>` / `-s <path>` point the bar at a specific config or CSS file
+(these take precedence over the locations above):
+
+```sh
+mangobar -c ~/alt/config.jsonc -s ~/alt/style.css
+```
+
 The bar appears automatically and picks up the config and style files above.
 See [Installation](./Installation) for build and package-manager options,
 [Configuration](./Configuration) for every bar/module option, and
