@@ -20,6 +20,7 @@ profile syntax and examples.
 | `css` / `style` | string | — | Path to the CSS style file (overrides the default location) |
 | `scroll-interval` | int (ms) | `0` | Debounce window for scroll actions (see below) |
 | `smooth-scrolling-threshold` | float | `5.0` | Pointer-axis distance that produces one synthetic scroll step |
+| `sys-interval` | int (s) | `2` | Default refresh interval for polled modules (`cpu`, `memory`, `network`, `battery`, `clock`) |
 | `modules-left` | array | — | Modules anchored to the left edge |
 | `modules-center` | array | — | Modules forced to the true screen center |
 | `modules-right` | array | — | Modules anchored to the right edge |
@@ -96,6 +97,26 @@ step count.
 ```jsonc
 "backlight": { "smooth-scrolling-threshold": 5.0 }
 ```
+
+### `interval` (polled modules)
+
+The `cpu`, `memory` and `network` modules refresh on a fixed interval. Set
+`interval` (seconds) on a module to override the global `sys-interval` for
+that module only; `0` or an omitted key falls back to the global value.
+
+```jsonc
+"sys-interval": 2,      // default for every polled module
+
+"cpu":     { "format": " {load}%", "interval": 1 },
+"memory":  { "format": " {}%",     "interval": 5 },
+"network": { "format": " {ifname}", "format-alt": "↓{down} ↑{up}", "interval": 1 }
+```
+
+`cpu` usage is a rate averaged over the interval, and `network` up/down
+speeds are averaged over the interval as well, so larger intervals give
+steadier readings. Modules not listed above ignore `interval`:
+`pulseaudio` and `backlight` update on system events, while `battery` and
+`clock` follow the global `sys-interval`.
 
 ### `format-alt`
 

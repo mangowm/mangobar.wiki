@@ -15,6 +15,7 @@ Shows memory usage, read from `/proc`.
 | Option | Type | Default | Description |
 | --- | --- | --- | --- |
 | `format` | string | `MEM:{}%` | Display format |
+| `interval` | int (s) | global `sys-interval` | Refresh interval override; `0`/omitted uses the global value |
 
 ## Placeholders
 

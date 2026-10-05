@@ -18,6 +18,7 @@ and live up/down speeds (KB/s below 1MB/s, MB/s otherwise).
 | --- | --- | --- | --- |
 | `format` | string | `{ifname}` | Normal format |
 | `format-alt` | string | — | Speed format; toggled by left click |
+| `interval` | int (s) | global `sys-interval` | Refresh interval override; larger values smooth the speed reading |
 
 ## Placeholders
 
