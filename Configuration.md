@@ -114,7 +114,9 @@ that module only; `0` or an omitted key falls back to the global value.
 
 `cpu` usage is a rate averaged over the interval, and `network` up/down
 speeds are averaged over the interval as well, so larger intervals give
-steadier readings. Modules not listed above ignore `interval`:
+steadier readings. The `network` module additionally re-detects its interface
+immediately on network `udev` events, so a link change does not have to wait
+for the next interval. Modules not listed above ignore `interval`:
 `pulseaudio` and `backlight` update on system events, while `battery` and
 `clock` follow the global `sys-interval`.
 
@@ -126,7 +128,7 @@ configured).
 
 ```jsonc
 "network": {
-    "format": "󰈀 {ifname}",
+    "format": "{icon} {ifname}",
     "format-alt": "↓{down} ↑{up}"
 }
 ```

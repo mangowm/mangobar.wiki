@@ -70,6 +70,18 @@ CSS priority is `$MANGOBAR_CSS` > `~/.config/mangobar/style.css`.
 | `#tags.empty` | Empty tag |
 | `#tags:hover` | Tag under the pointer |
 
+### Network states
+
+States can be combined: a connected wifi link matches both
+`#network.connected` and `#network.wifi`.
+
+| State | Meaning |
+| --- | --- |
+| `#network.connected` | An interface is up (default route present) |
+| `#network.disconnected` | No active interface |
+| `#network.wifi` | The active interface is wireless |
+| `#network.ethernet` | The active interface is wired |
+
 ## Full example
 
 See the bundled [`style.css.example`](https://github.com/mangowm/mangobar/blob/main/style.css.example).
