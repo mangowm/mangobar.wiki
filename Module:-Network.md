@@ -46,6 +46,7 @@ away.
 | Placeholder | Description |
 | --- | --- |
 | `{}` / `{ifname}` | Active interface name (empty while disconnected) |
+| `{ipaddr}` / `{ip}` | IPv4 address of the active interface (empty when unaddressed) |
 | `{ssid}` / `{essid}` | SSID of the associated wireless network (empty on wired links) |
 | `{signal}` | Signal-strength icon picked from `signal-icons` (empty when unavailable) |
 | `{strength}` / `{signal-percent}` | Signal strength as a percentage (0–100) |
