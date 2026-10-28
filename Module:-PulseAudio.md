@@ -12,9 +12,8 @@ PulseAudio events.
     "format-muted": " {volume}% {bt}",
     "icons": ["", "", "", "", "", "", "", ""],
     "icon-bluetooth": "󰂯",
-    "on-click": "pamixer -t",
-    "on-scroll-up": "pamixer -i 2",
-    "on-scroll-down": "pamixer -d 2"
+    "scroll-step": 2,
+    "max-volume": 150
 }
 ```
 
@@ -27,6 +26,14 @@ PulseAudio events.
 | `icons` | string array | — | Icons shown by volume level |
 | `icon-muted` | string | — | Icon used when muted |
 | `icon-bluetooth` | string | — | Bluetooth marker shown when the active sink is a BT device |
+| `scroll-step` | number | `2` | Percentage points to change per wheel tick |
+| `max-volume` | number | `100` | Maximum volume percent reachable by scrolling |
+| `on-scroll-up` / `on-scroll-down` | string | — | Custom commands that replace the built-in wheel handling |
+
+The module controls the default sink directly through mangobar's PulseAudio
+connection. Volumes above 100% are displayed as their actual value. Configuring
+either scroll command replaces both built-in scroll directions; commands may
+use the other common action options such as `on-click`.
 
 ## Placeholders
 

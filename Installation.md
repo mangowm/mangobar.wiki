@@ -48,8 +48,9 @@ sudo ninja -C build install
 If `meson.build` changes after a `git pull`, ninja re-runs meson
 automatically; install any newly added dependencies first.
 
-> **Note:** `pamixer` / `brightnessctl` are only needed if your config's
-> click/scroll actions call them.
+> **Note:** Built-in volume and brightness scrolling do not require `pamixer`
+> or `brightnessctl`. They are only needed if your click/scroll commands call
+> them.
 
 ## Nix
 
