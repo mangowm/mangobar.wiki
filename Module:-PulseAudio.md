@@ -12,7 +12,7 @@ PulseAudio events.
     "format-muted": " {volume}% {bt}",
     "icons": ["", "", "", "", "", "", "", ""],
     "icon-bluetooth": "󰂯",
-    "scroll-step": 2,
+    "scroll-step": 5,
     "max-volume": 150
 }
 ```
@@ -26,7 +26,7 @@ PulseAudio events.
 | `icons` | string array | — | Icons shown by volume level |
 | `icon-muted` | string | — | Icon used when muted |
 | `icon-bluetooth` | string | — | Bluetooth marker shown when the active sink is a BT device |
-| `scroll-step` | number | `2` | Percentage points to change per wheel tick |
+| `scroll-step` | number | `5` | Percentage points to change per wheel tick |
 | `max-volume` | number | `100` | Maximum volume percent reachable by scrolling |
 | `on-scroll-up` / `on-scroll-down` | string | — | Custom commands that replace the built-in wheel handling |
 

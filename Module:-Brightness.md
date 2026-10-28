@@ -9,7 +9,7 @@ or set with `device`). Updates immediately on external changes via udev.
 "backlight": {
     "format": "{icon} {percent}%",
     "icons": ["󰃞", "󰃟", "󰃝", "󰃝", "󰃠", "󰃠", "󰃠"],
-    "scroll-step": 5
+    "scroll-step": 2
 }
 ```
 
@@ -20,7 +20,7 @@ or set with `device`). Updates immediately on external changes via udev.
 | `format` | string | — | Display format (see placeholders) |
 | `icons` | string array | — | Nerd-font icons shown by brightness level |
 | `device` | string | auto | Backlight device under `/sys/class/backlight` |
-| `scroll-step` | number | `5` | Percentage points to change per wheel tick |
+| `scroll-step` | number | `2` | Percentage points to change per wheel tick |
 | `on-scroll-up` / `on-scroll-down` | string | — | Custom commands that replace the built-in wheel handling |
 
 Wheel input changes the selected backlight directly. mangobar writes the
