@@ -1,5 +1,3 @@
-# Module: Keymode
-
 Shows the current keymode from mangowm IPC.
 
 ```jsonc

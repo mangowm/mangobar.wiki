@@ -1,5 +1,3 @@
-# Module: Layout
-
 Shows the current layout symbol from mangowm IPC.
 
 ```jsonc

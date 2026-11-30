@@ -1,5 +1,3 @@
-# Module: Clock
-
 Two clock modules are available: `clock#time` and `clock#date`, with
 separate CSS (`#clock` and `#clock.date`). Date names follow the system
 locale (e.g. Chinese month/weekday names).

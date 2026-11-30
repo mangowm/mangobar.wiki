@@ -1,5 +1,3 @@
-# Module: Memory
-
 Shows memory usage, read from `/proc`.
 
 ```jsonc

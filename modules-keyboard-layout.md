@@ -1,5 +1,3 @@
-# Module: Keyboard Layout
-
 Shows the current keyboard layout from mangowm IPC.
 
 ```jsonc

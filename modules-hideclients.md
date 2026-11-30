@@ -1,5 +1,3 @@
-# Module: Hideclients
-
 Shows the hidden-window count for the monitor. The module hides itself while
 the count is zero.
 

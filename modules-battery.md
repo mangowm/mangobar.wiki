@@ -1,5 +1,3 @@
-# Module: Battery
-
 Shows charge percent and status. By default the first battery found is used;
 on multi-battery laptops each battery can be shown separately with
 `battery#BAT0`, `battery#BAT1`, ... — each instance is configured and styled

@@ -1,5 +1,3 @@
-# Module: Tags (workspaces)
-
 Shows the mangowm tag buttons (workspaces). Place `workspaces` in a
 `modules-*` list.
 

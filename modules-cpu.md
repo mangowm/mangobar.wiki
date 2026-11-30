@@ -1,5 +1,3 @@
-# Module: CPU
-
 Shows CPU usage or load average.
 
 ```jsonc

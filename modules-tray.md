@@ -1,5 +1,3 @@
-# Module: Tray
-
 StatusNotifierItem system tray (DBusMenu), with a side-opening context menu.
 Right-click a tray item with a menu to open it; clicking outside closes it.
 

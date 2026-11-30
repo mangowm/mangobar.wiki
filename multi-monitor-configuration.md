@@ -1,5 +1,3 @@
-# Multi-Monitor Configuration
-
 mangobar can run a different bar on each output (monitor). Instead of a
 single global configuration you may supply **profiles**, each optionally
 bound to one or more Wayland output names (for example `DP-1`,
@@ -166,5 +164,5 @@ services.mangobar = {
 
 An empty list is rejected.
 
-See [Configuration](./Configuration) for the full list of options available
+See [Configuration](configuration) for the full list of options available
 inside each profile.

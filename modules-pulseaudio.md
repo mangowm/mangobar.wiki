@@ -1,5 +1,3 @@
-# Module: PulseAudio
-
 Shows the PulseAudio volume (the "volume" module, with ALSA fallback), mute
 state and Bluetooth marker. Updates immediately on external changes via
 PulseAudio events.

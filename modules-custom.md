@@ -1,5 +1,3 @@
-# Module: Custom
-
 User-defined modules are declared as `custom/<name>` in a `modules-*` list
 and defined under the same key in the config file.
 

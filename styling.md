@@ -1,5 +1,3 @@
-# Styling
-
 `~/.config/mangobar/style.css` supports a small, focused CSS subset.
 
 ## Supported Properties

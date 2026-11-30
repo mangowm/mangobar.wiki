@@ -1,5 +1,3 @@
-# Welcome to the mangobar wiki!
-
 **mangobar** is a Wayland status bar for
 [mangowm](https://github.com/mangowm/mangowm), built on `wlr-layer-shell`.
 It reads all of its runtime settings from JSONC and CSS; there are no
@@ -42,8 +40,8 @@ mangobar -c ~/alt/config.jsonc -s ~/alt/style.css
 ```
 
 The bar appears automatically and picks up the config and style files above.
-See [Installation](./Installation) for build and package-manager options,
-[Configuration](./Configuration) for every bar/module option, and
-[Styling](./Styling) for the CSS side. Running multiple monitors with a
+See [Installation](installation) for build and package-manager options,
+[Configuration](configuration) for every bar/module option, and
+[Styling](styling) for the CSS side. Running multiple monitors with a
 different bar on each one is covered in
-[Multi-Monitor Configuration](./Multi-Monitor-Configuration).
+[Multi-Monitor Configuration](multi-monitor-configuration).

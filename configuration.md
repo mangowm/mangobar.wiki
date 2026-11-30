@@ -1,5 +1,3 @@
-# Configuration
-
 The configuration is a JSONC file (JSON with `//` comments and trailing
 commas allowed). mangobar reads it from `$MANGOBAR_CONFIG` or
 `~/.config/mangobar/config.jsonc`.
@@ -7,7 +5,7 @@ commas allowed). mangobar reads it from `$MANGOBAR_CONFIG` or
 For multi-monitor setups the top level may also be an **array of
 profiles**, each bound to one or more outputs by name, so every monitor can
 have its own modules, height and formats. See
-[Multi-Monitor Configuration](./Multi-Monitor-Configuration) for the
+[Multi-Monitor Configuration](multi-monitor-configuration) for the
 profile syntax and examples.
 
 ## Bar Options
@@ -136,7 +134,7 @@ configured).
 ## Example
 
 See the bundled [`config.jsonc`](https://github.com/mangowm/mangobar/blob/main/config.jsonc)
-for a complete example, and [Styling](./Styling) for the CSS side.
+for a complete example, and [Styling](styling) for the CSS side.
 
 ## Module actions
 

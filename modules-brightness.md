@@ -1,5 +1,3 @@
-# Module: Brightness
-
 Shows backlight brightness, read from `/sys/class/backlight` (auto-detected
 or set with `device`). Updates immediately on external changes via udev.
 

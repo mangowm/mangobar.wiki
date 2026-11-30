@@ -1,5 +1,3 @@
-# Module: Network
-
 Shows the interface currently carrying traffic together with its link state
 (connected / disconnected) and connection type (wifi / ethernet). Clicking
 toggles between the normal format and live up/down speeds (KB/s below 1MB/s,

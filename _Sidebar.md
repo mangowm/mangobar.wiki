@@ -1,21 +1,23 @@
-- [Home](./Home)
-- [Installation](./Installation)
-- [Configuration](./Configuration)
-- [Multi-Monitor Configuration](./Multi-Monitor-Configuration)
-- [Styling](./Styling)
-- Modules:
-    - [Tags (workspaces)](./Module:-Tags)
-    - [Window](./Module:-Window)
-    - [Layout](./Module:-Layout)
-    - [Custom](./Module:-Custom)
-    - [Battery](./Module:-Battery)
-    - [CPU](./Module:-CPU)
-    - [Memory](./Module:-Memory)
-    - [PulseAudio](./Module:-PulseAudio)
-    - [Brightness](./Module:-Brightness)
-    - [Network](./Module:-Network)
-    - [Clock](./Module:-Clock)
-    - [Hideclients](./Module:-Hideclients)
-    - [Keymode](./Module:-Keymode)
-    - [Keyboard Layout](./Module:-Keyboard-Layout)
-    - [Tray](./Module:-Tray)
+## General
+- [[Home|Introduction]]
+- [[installation|Installation]]
+- [[configuration|Configuration]]
+- [[multi-monitor-configuration|Multi-Monitor Configuration]]
+- [[styling|Styling]]
+
+## Modules
+- [[modules-battery|Battery]]
+- [[modules-brightness|Brightness]]
+- [[modules-clock|Clock]]
+- [[modules-cpu|CPU]]
+- [[modules-custom|Custom]]
+- [[modules-hideclients|Hideclients]]
+- [[modules-keyboard-layout|Keyboard Layout]]
+- [[modules-keymode|Keymode]]
+- [[modules-layout|Layout]]
+- [[modules-memory|Memory]]
+- [[modules-network|Network]]
+- [[modules-pulseaudio|PulseAudio]]
+- [[modules-tags|Tags (workspaces)]]
+- [[modules-tray|Tray]]
+- [[modules-window|Window]]

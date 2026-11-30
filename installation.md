@@ -1,5 +1,3 @@
-# Installation
-
 ## Dependencies
 
 Build tools: `meson`, `ninja`, `wayland-scanner` (part of `wayland`),
