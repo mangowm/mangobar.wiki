@@ -19,5 +19,6 @@
 - [[Network|modules-network]]
 - [[PulseAudio|modules-pulseaudio]]
 - [[Tags (workspaces)|modules-tags]]
+- [[Temperature|modules-temperature]]
 - [[Tray|modules-tray]]
 - [[Window|modules-window]]
